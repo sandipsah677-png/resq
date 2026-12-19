@@ -144,7 +144,7 @@ export default function TrackRequestScreen({ onBack, request, onUpdateStep }) {
           <div className="p-3.5 rounded-2xl bg-[#F9FAFB] border border-[#ECEEF2] flex items-center justify-between">
             <div className="flex items-center gap-3">
               <img
-                src="/images/technician-rohit.jpg"
+                src={`${import.meta.env.BASE_URL}images/technician-rohit.jpg`}
                 alt={request?.technician?.name || 'Rohit Kumar'}
                 className="w-12 h-12 rounded-full object-cover border-2 border-[#F7D147] shadow-xs"
               />

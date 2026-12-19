@@ -18,7 +18,7 @@ export default function CarWithSpeedLines({ className = '' }) {
       </svg>
 
       <img
-        src="/images/white-sedan.jpg"
+        src={`${import.meta.env.BASE_URL}images/white-sedan.jpg`}
         alt="White Sedan Vehicle"
         className="relative z-10 w-[86%] max-w-[290px] h-auto object-contain mix-blend-multiply drop-shadow-[0_10px_14px_rgba(0,0,0,0.08)]"
       />

@@ -23,7 +23,7 @@ export default function SplashScreen({ onFinish }) {
     >
       {/* Background highway sunrise image fading cleanly into white top */}
       <img
-        src="/images/splash-highway.jpg"
+        src={`${import.meta.env.BASE_URL}images/splash-highway.jpg`}
         alt="Highway at sunrise"
         className="absolute inset-0 w-full h-full object-cover object-bottom"
       />

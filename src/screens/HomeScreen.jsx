@@ -81,7 +81,7 @@ export default function HomeScreen({
           {/* Hero Banner */}
           <div className="relative rounded-3xl overflow-hidden shadow-[0_10px_28px_rgba(17,24,39,0.14)] min-h-[192px] flex items-center">
             <img
-              src="/images/hero-towtruck.jpg"
+              src={`${import.meta.env.BASE_URL}images/hero-towtruck.jpg`}
               alt="ResQ2 Roadside Tow Truck"
               className="absolute inset-0 w-full h-full object-cover object-right"
             />

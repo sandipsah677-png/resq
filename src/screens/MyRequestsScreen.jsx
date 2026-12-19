@@ -50,7 +50,7 @@ export default function MyRequestsScreen({
                   <div className="w-16 h-14 rounded-2xl bg-[#F9FAFB] flex items-center justify-center overflow-hidden shrink-0">
                     {req.serviceId === 'towing' ? (
                       <img
-                        src="/images/white-sedan.jpg"
+                        src={`${import.meta.env.BASE_URL}images/white-sedan.jpg`}
                         alt={req.serviceName}
                         className="w-15 h-11 object-contain mix-blend-multiply"
                       />
