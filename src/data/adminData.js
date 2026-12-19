@@ -1,0 +1,263 @@
+export const ADMIN_KPIS = [
+  {
+    id: 'customers',
+    label: 'Total Customers',
+    value: '12,450',
+    trend: '12%',
+    theme: 'dark',
+  },
+  {
+    id: 'subscriptions',
+    label: 'Active Subscriptions',
+    value: '8,930',
+    trend: '18%',
+    theme: 'gold',
+  },
+  {
+    id: 'requests',
+    label: 'Total Service Requests',
+    value: '3,245',
+    trend: '15%',
+    theme: 'dark',
+  },
+  {
+    id: 'revenue',
+    label: 'Total Revenue',
+    value: '₹24,89,000',
+    trend: '20%',
+    theme: 'gold',
+  },
+];
+
+export const REVENUE_SERIES = {
+  'Last 6 Months': [
+    { month: 'Jul', value: 4.1, amount: '₹4,10,000' },
+    { month: 'Aug', value: 6.0, amount: '₹6,00,000' },
+    { month: 'Sep', value: 8.1, amount: '₹8,10,000' },
+    { month: 'Oct', value: 8.7, amount: '₹8,70,000' },
+    { month: 'Nov', value: 9.2, amount: '₹9,20,000' },
+    { month: 'Dec', value: 12.45, amount: '₹12,45,000' },
+  ],
+  'Last 12 Months': [
+    { month: 'Feb', value: 2.8, amount: '₹2,80,000' },
+    { month: 'Apr', value: 4.5, amount: '₹4,50,000' },
+    { month: 'Jun', value: 5.9, amount: '₹5,90,000' },
+    { month: 'Aug', value: 7.8, amount: '₹7,80,000' },
+    { month: 'Oct', value: 10.2, amount: '₹10,20,000' },
+    { month: 'Dec', value: 12.45, amount: '₹12,45,000' },
+  ],
+};
+
+export const INITIAL_ADMIN_PLANS = [
+  {
+    id: 'plan-1y',
+    name: '1 Year Plan',
+    price: '₹799',
+    numericPrice: 799,
+    duration: '/ for 1 year',
+    popular: false,
+    dark: false,
+    features: ['24×7 Roadside Support', 'Unlimited Assistance', 'Peace of Mind'],
+  },
+  {
+    id: 'plan-1y-qr',
+    name: '1 Year Plan with QR',
+    price: '₹999',
+    numericPrice: 999,
+    duration: '/ for 5 year',
+    popular: true,
+    dark: true,
+    features: ['24×7 Support', 'Unlimited Assistance', 'QR Based Service'],
+  },
+  {
+    id: 'plan-5y',
+    name: '5 Years Plan',
+    price: '₹2,999',
+    numericPrice: 2999,
+    duration: '/ for 5 years',
+    popular: false,
+    dark: false,
+    features: ['24×7 Assistance', 'Long Term Protection', 'Best Value'],
+  },
+];
+
+export const INITIAL_ADMIN_REQUESTS = [
+  {
+    id: 1,
+    code: 'REQ-3011',
+    customer: 'Sandeep Sah',
+    service: 'Towing Service',
+    location: 'Bhopal, MP',
+    status: 'Assigned',
+    mechanic: 'Ramesh Kumar',
+    eta: '12 min',
+  },
+  {
+    id: 2,
+    code: 'REQ-3012',
+    customer: 'Rohit Kumar',
+    service: 'Battery Jump Start',
+    location: 'Indore, MP',
+    status: 'In Progress',
+    mechanic: 'Suresh Patel',
+    eta: '15 min',
+  },
+  {
+    id: 3,
+    code: 'REQ-3013',
+    customer: 'Priya Sharma',
+    service: 'Mechanic Support',
+    location: 'Ujjain, MP',
+    status: 'On the Way',
+    mechanic: 'Ramesh Kumar',
+    eta: '10 min',
+  },
+  {
+    id: 4,
+    code: 'REQ-3014',
+    customer: 'Amit Verma',
+    service: 'Tyre Change',
+    location: 'Dewas, MP',
+    status: 'Completed',
+    mechanic: 'Vikash Singh',
+    eta: '0 min',
+  },
+  {
+    id: 5,
+    code: 'REQ-3015',
+    customer: 'Neha Gupta',
+    service: 'Fuel Delivery',
+    location: 'Bhopal, MP',
+    status: 'Closed',
+    mechanic: 'Suresh Patel',
+    eta: '0 min',
+  },
+];
+
+export const INITIAL_CUSTOMERS = [
+  {
+    id: 'C-101',
+    name: 'Sandeep Sah',
+    phone: '+91 7011039707',
+    city: 'Bhopal, MP',
+    plan: '1 Year Plan with QR',
+    status: 'Active',
+    avatar: 'images/technician-rohit.jpg',
+  },
+  {
+    id: 'C-102',
+    name: 'Rohit Kumar',
+    phone: '+91 9876543210',
+    city: 'Indore, MP',
+    plan: '1 Year Plan',
+    status: 'Active',
+    avatar: 'images/mechanic-ramesh.jpg',
+  },
+  {
+    id: 'C-103',
+    name: 'Priya Sharma',
+    phone: '+91 8765432109',
+    city: 'Ujjain, MP',
+    plan: '5 Years Plan',
+    status: 'Active',
+    avatar: null,
+  },
+  {
+    id: 'C-104',
+    name: 'Amit Verma',
+    phone: '+91 9123456780',
+    city: 'Dewas, MP',
+    plan: '1 Year Plan with QR',
+    status: 'Active',
+    avatar: 'images/technician-rohit.jpg',
+  },
+];
+
+export const INITIAL_ADMIN_PAYMENTS = [
+  {
+    id: 'PAY-501',
+    date: '10 Dec 2026',
+    customer: 'Sandeep Sah',
+    amount: '₹999',
+    method: 'UPI (GPay)',
+    status: 'Paid',
+  },
+  {
+    id: 'PAY-502',
+    date: '09 Dec 2026',
+    customer: 'Rohit Kumar',
+    amount: '₹799',
+    method: 'Debit Card',
+    status: 'Paid',
+  },
+  {
+    id: 'PAY-503',
+    date: '08 Dec 2026',
+    customer: 'Priya Sharma',
+    amount: '₹2,999',
+    method: 'UPI (PhonePe)',
+    status: 'Paid',
+  },
+  {
+    id: 'PAY-504',
+    date: '06 Dec 2026',
+    customer: 'Amit Verma',
+    amount: '₹999',
+    method: 'Credit Card',
+    status: 'Paid',
+  },
+];
+
+export const INITIAL_MECHANICS = [
+  {
+    id: 'M-01',
+    name: 'Ramesh Kumar',
+    status: 'Online',
+    rating: '4.8',
+    city: 'Bhopal, MP',
+    jobs: 148,
+    avatar: 'images/mechanic-ramesh.jpg',
+  },
+  {
+    id: 'M-02',
+    name: 'Vikash Singh',
+    status: 'Offline',
+    rating: '4.7',
+    city: 'Dewas, MP',
+    jobs: 94,
+    avatar: 'images/technician-rohit.jpg',
+  },
+  {
+    id: 'M-03',
+    name: 'Suresh Patel',
+    status: 'Online',
+    rating: '4.9',
+    city: 'Indore, MP',
+    jobs: 215,
+    avatar: 'images/mechanic-ramesh.jpg',
+  },
+];
+
+export const ADMIN_NOTIFICATIONS = [
+  {
+    id: 'an1',
+    title: 'New Towing Request (#REQ-3011)',
+    body: 'Sandeep Sah requested Towing Service at Bhopal, MP.',
+    time: '2 min ago',
+    unread: true,
+  },
+  {
+    id: 'an2',
+    title: '5 Years Plan Purchased',
+    body: 'Priya Sharma subscribed to 5 Years Plan (₹2,999).',
+    time: '1 hr ago',
+    unread: true,
+  },
+  {
+    id: 'an3',
+    title: 'Mechanic Suresh Patel Online',
+    body: 'Suresh Patel checked in for Indore highway shift.',
+    time: '3 hrs ago',
+    unread: true,
+  },
+];
